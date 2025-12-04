@@ -4,8 +4,10 @@ public class Main {
         return Math.round(kilometresPerHour / 1.609); // ez
     }
     public static void printConversion (double kilometersPerHour) {
-        if  (kilometersPerHour < 0) System.out.println("Invalid value");
-         else System.out.println(kilometersPerHour + " km/h = " + Math.round(kilometersPerHour / 1.609) + " mi/h");
+        long milesPerHour = toMilesPerHour(kilometersPerHour);
+
+        if  (milesPerHour < 0) System.out.println("Invalid value");
+         else System.out.println(kilometersPerHour + " km/h = " + milesPerHour + " mi/h");
     }
     public static void main() {
         System.out.println(toMilesPerHour(1.5)); // 1
